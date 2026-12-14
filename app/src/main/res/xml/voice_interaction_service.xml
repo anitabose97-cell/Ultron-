@@ -2,5 +2,4 @@
 <voice-interaction-service xmlns:android="http://schemas.android.com/apk/res/android"
     android:recognitionService="com.ultron.assistant.assist.UltronRecognitionService"
     android:sessionService="com.ultron.assistant.assist.UltronSessionService"
-    android:supportsAssist="true"
-    android:supportsLaunchVoiceActivity="true" />
+    android:supportsAssist="true"/>
